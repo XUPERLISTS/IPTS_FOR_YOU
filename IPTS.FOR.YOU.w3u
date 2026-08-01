@@ -15,7 +15,7 @@
     {
       "name": "Ipts For You 1",
       "image": "https://i.postimg.cc/vBXLqtcp/logo8-28-02839.png",
-      "url": "http://lunar.pm:8080/get.php?username=2055735047&password=PtuUrexwIC&type=m3u_plus&output=m3u8",
+      "url": "http://cf.business-cdn-8k.com:80/get.php?username=5faef69ca37d&password=f36d155e3f&type=m3u_plus",
       "http-user-agent": "VLC/3.0.18 LibVLC/3.0.18",
       "buffer": "500",
       "timeout": "5",
@@ -24,7 +24,7 @@
     {
       "name": "Ipts For You 2",
       "image": "https://i.postimg.cc/vBXLqtcp/logo8-28-02839.png",
-      "url": "http://tkosportz.live:25461/get.php?username=rtaylor2023114515&password=TbEZvh18A3&type=m3u_plus&output=m3u8",
+      "url": "http://tv-213424.ifiesta.net:8080/get.php?username=TV-7926745948196&password=892281004173&type=m3u_plus",
       "http-user-agent": "VLC/3.0.18 LibVLC/3.0.18",
       "buffer": "500",
       "timeout": "5",
@@ -33,7 +33,7 @@
     {
       "name": "Ipts For You 3",
       "image": "https://i.postimg.cc/vBXLqtcp/logo8-28-02839.png",
-      "url": "http://rlatinop.com:8880/get.php?username=jp0x001&password=wJaThgzBZVjk&type=m3u_plus&output=m3u8",
+      "url": "http://sacacama.com:8080/get.php?username=playtv-new2&password=mUnj3MNCeMf3&type=m3u_plus",
       "http-user-agent": "VLC/3.0.18 LibVLC/3.0.18",
       "buffer": "500",
       "timeout": "5",
@@ -42,7 +42,7 @@
      {
       "name": "Ipts For You 4",
       "image": "https://i.postimg.cc/vBXLqtcp/logo8-28-02839.png",
-      "url": "http://tkosportz.live:25461/get.php?username=miss.sara&password=8749634&type=m3u_plus&output=m3u8",
+      "url": "http://sacacama.com:8080/get.php?username=ModroM&password=B4fcG4M&type=m3u_plus&output=m3u8",
       "http-user-agent": "VLC/3.0.18 LibVLC/3.0.18",
       "buffer": "500",
       "timeout": "5",
